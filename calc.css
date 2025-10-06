@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-size: 30px;
+    background-color: black;
+    font-family: monospace;
+}
+.wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.blackscreen{
+    grid-area: blackscreen;
+}
+.C{
+    grid-area: C;
+}
+.backspace{
+    grid-area: backspace;
+}
+.divide{
+    grid-area: divide;
+}
+.seven{
+    grid-area: seven;
+}
+.eight{
+    grid-area: eight;
+}
+.nine{
+    grid-area: nine;
+}
+.multiply{
+    grid-area: multiply;
+}
+.four{
+    grid-area: four;
+}
+.five{
+    grid-area: five;
+}
+.six{
+    grid-area: six;
+}
+.subtract{
+    grid-area: subtract;
+}
+.one{
+    grid-area: one;
+}
+.two{
+    grid-area: two;
+}
+.three{
+    grid-area: three;
+}
+.add{
+    grid-area: add;
+}
+.zero{
+    grid-area: zero;
+}
+.equals{
+    grid-area: equals;
+}
+
+.container{
+    display: grid;
+    grid-template-areas:
+        "blackscreen blackscreen blackscreen blackscreen"
+        "C C backspace divide"
+        "seven eight nine multiply"
+        "four five six subtract"
+        "one two three add"
+        "zero zero zero equals";
+}
+.container button{
+    font-size: 35px;
+    padding: 30px;
+    margin: 2px;
+    border: none;
+    background-color: #D4D4D2;
+    font-family: monospace;
+    font-weight:100;
+}
+.container button:hover{
+    background-color: #A9A9A9;
+}
+.container button.number:active {
+  background-color: #8a8a8a;
+  transform: scale(0.98);
+  transition: all 0.2s ease-in-out;
+}
+.container button.clear:active {
+  background-color: #8a8a8a;
+  transform: scale(0.98);
+  transition: all 0.2s ease-in-out;
+}
+.blackscreen{
+    display: flex;
+    justify-content: right;
+    padding: 30px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    background-size:auto;
+    font-size: 40px;
+}
+.container button.operator{
+    background-color: #eb9d31;
+    color: white;
+    font-size: larger;
+}
+.container button.operator:active {
+  background-color: #c67c1a;
+  transform: scale(0.98);
+  transition: all 0.2s ease-in-out;
+}
